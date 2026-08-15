@@ -1,5 +1,5 @@
 /* ============================================================
-   MAYA — case study page styles
+   MONISHKA — case study page styles
    ============================================================ */
 
 .case-hero {
@@ -44,7 +44,7 @@
   padding: 10px 14px;
   background: var(--ink);
 }
-.case-visual .cv-bar i { width: 9px; height: 9px; border-radius: 50%; background: rgba(244, 241, 234, 0.35); }
+.case-visual .cv-bar i { width: 9px; height: 9px; border-radius: 50%; background: rgba(243, 235, 221, 0.35); }
 .case-visual .cv-bar i:first-child { background: var(--accent); }
 .case-visual .cv-bar span {
   font-family: var(--f-mono);
@@ -172,7 +172,8 @@
 }
 .nav-back:hover { color: var(--accent); }
 
-.footer-case { padding-top: clamp(5rem, 12vh, 8rem); }
+.footer-case { padding-top: clamp(7rem, 16vh, 12rem); }
+.footer-case .contact-title { font-size: clamp(3rem, 11vw, 10rem); }
 
 @media (max-width: 900px) {
   .case-grid { grid-template-columns: repeat(2, 1fr); }

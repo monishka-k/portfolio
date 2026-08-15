@@ -1,9 +1,9 @@
 /* ============================================================
-   MAYA — cursor, magnetic, menu, nav
+   MONISHKA — cursor, magnetic, menu, nav
    ============================================================ */
 (() => {
   'use strict';
-  const { reduced } = window.MAYA;
+  const { reduced } = window.MONISHKA;
 
   const finePointer = window.matchMedia('(pointer: fine)').matches;
 
@@ -57,8 +57,8 @@
 
     // ring follows with lag
     (function loop() {
-      rx = window.MAYA.lerp(rx, mx, 0.16);
-      ry = window.MAYA.lerp(ry, my, 0.16);
+      rx = window.MONISHKA.lerp(rx, mx, 0.16);
+      ry = window.MONISHKA.lerp(ry, my, 0.16);
       ring.style.transform = `translate3d(${rx}px, ${ry}px, 0)`;
       requestAnimationFrame(loop);
     })();
@@ -80,8 +80,8 @@
       });
       el.addEventListener('mouseleave', () => { tx = 0; ty = 0; active = false; });
       (function loop() {
-        cx = window.MAYA.lerp(cx, tx, 0.16);
-        cy = window.MAYA.lerp(cy, ty, 0.16);
+        cx = window.MONISHKA.lerp(cx, tx, 0.16);
+        cy = window.MONISHKA.lerp(cy, ty, 0.16);
         if (Math.abs(cx) > 0.05 || Math.abs(cy) > 0.05) {
           el.style.transform = `translate3d(${cx}px, ${cy}px, 0)`;
         }
@@ -105,7 +105,7 @@
       btn.classList.add('is-active');
       if (smooth) smooth.lock();
       document.body.classList.add('no-scroll');
-      window.MAYA.initSplits(overlay);
+      window.MONISHKA.initSplits(overlay);
     };
     const closeMenu = () => {
       overlay.classList.remove('is-open');
@@ -168,8 +168,8 @@
   /* ---------- boot ---------- */
   document.addEventListener('DOMContentLoaded', () => {
     const wrap = document.getElementById('scroll-wrap');
-    const smooth = new window.MAYA.SmoothScroll(wrap);
-    window.MAYA.smooth = smooth;
+    const smooth = new window.MONISHKA.SmoothScroll(wrap);
+    window.MONISHKA.smooth = smooth;
     initCursor(smooth);
     initMagnetic();
     initMenu(smooth);

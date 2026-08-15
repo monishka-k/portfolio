@@ -1,5 +1,5 @@
 /* ============================================================
-   MAYA — animation core
+   MONISHKA — animation core
    Smooth weighted scrolling + scroll-linked animation registry
    ============================================================ */
 (() => {
@@ -260,7 +260,7 @@
     root.querySelectorAll('.split').forEach((el) => io.observe(el));
   }
 
-  window.MAYA = {
+  window.MONISHKA = {
     SmoothScroll, reduced, clamp, lerp, map, easeOut,
     splitWords, initReveals, initSplits
   };

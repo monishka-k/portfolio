@@ -25,15 +25,20 @@ inline_fonts() {
 }
 
 build() {
-  local src="$1" dst="$2" extra_css="$3" extra_js="$4"
+  local src="$1" dst="$2" extra_css="$3" extra_js="$4" vendor_js="$5"
 
   # combined css + js
   local cssfiles=(css/base.css css/index.css)
   [ -n "$extra_css" ] && cssfiles+=("$extra_css")
   cat "${cssfiles[@]}" > "$TMP/all.css"
   inline_fonts "$TMP/all.css" "$TMP/all.inlined.css"
-  local jsfiles=(js/scroller.js js/core.js)
-  [ -n "$extra_js" ] && jsfiles+=("$extra_js")
+  local jsfiles=()
+  [ -n "$vendor_js" ] && jsfiles+=("$vendor_js")
+  jsfiles+=(js/scroller.js js/core.js)
+  if [ -n "$extra_js" ]; then
+    local f
+    for f in $extra_js; do jsfiles+=("$f"); done
+  fi
   cat "${jsfiles[@]}" > "$TMP/all.js"
 
   sed -e "/<!-- @@INLINE_CSS@@ -->/{r $TMP/all.inlined.css" -e "d" -e "}" \
@@ -45,11 +50,13 @@ build() {
       -e '/<script src="js\/core.js"><\/script>/d' \
       -e '/<script src="js\/index.js"><\/script>/d' \
       -e '/<script src="js\/project.js"><\/script>/d' \
+      -e '/<script src="js\/hero3d.js"><\/script>/d' \
+      -e '/<script src="assets\/vendor\/three.min.js"><\/script>/d' \
       "$src" > "$dst"
   echo "built $dst ($(wc -c < "$dst") bytes)"
 }
 
-build "index.html" "$OUT/index.html" "" "js/index.js"
-build "project.html" "$OUT/project.html" "" "js/project.js"
+build "index.html" "$OUT/index.html" "" "js/index.js js/hero3d.js" "assets/vendor/three.min.js"
+build "project.html" "$OUT/project.html" "" "js/project.js" ""
 rm -rf "$TMP"
 echo "done"

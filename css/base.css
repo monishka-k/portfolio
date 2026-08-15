@@ -1,5 +1,5 @@
 /* ============================================================
-   MAYA — base styles / design tokens
+   MONISHKA — base styles / design tokens
    ============================================================ */
 
 @font-face {
@@ -39,20 +39,31 @@
 }
 
 :root {
-  --ink: #16130f;
-  --ink-soft: #4a453d;
-  --paper: #f4f1ea;
-  --paper-2: #ece8de;
-  --paper-3: #e4dfd2;
-  --accent: #e0340b;
-  --accent-soft: rgba(224, 52, 11, 0.12);
-  --dark: #121110;
-  --dark-2: #1a1815;
-  --cream: #f4f1ea;
-  --line: rgba(22, 19, 15, 0.14);
-  --line-strong: rgba(22, 19, 15, 0.38);
-  --dark-line: rgba(244, 241, 234, 0.16);
-  --dark-line-strong: rgba(244, 241, 234, 0.42);
+  /* editorial palette — warm cream, deep ink navy, electric coral,
+     acid chartreuse, muted blue. cream + ink dominate; the rest are
+     accents used deliberately. */
+  --cream: #F3EBDD;
+  --cream-2: #EAE0CD;
+  --cream-3: #E0D4BC;
+  --ink: #101827;
+  --ink-soft: #46536B;
+  --ink-faint: #7A8698;
+  --accent: #FF5A5F;
+  --accent-soft: rgba(255, 90, 95, 0.14);
+  --lime: #D8FF3E;
+  --lime-soft: rgba(216, 255, 62, 0.16);
+  --blue: #7C9FFF;
+  --blue-soft: rgba(124, 159, 255, 0.16);
+  --dark: #101827;
+  --dark-2: #1B2436;
+  --dark-3: #26324A;
+  --paper: #F3EBDD;
+  --paper-2: #EAE0CD;
+  --paper-3: #E0D4BC;
+  --line: rgba(16, 24, 39, 0.16);
+  --line-strong: rgba(16, 24, 39, 0.4);
+  --dark-line: rgba(243, 235, 221, 0.16);
+  --dark-line-strong: rgba(243, 235, 221, 0.4);
 
   --f-serif: 'Fraunces', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
   --f-sans: 'Space Grotesk', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
@@ -312,7 +323,7 @@ html.js .reveal[data-delay="3"] { transition-delay: 0.26s; }
     width: 42px;
     height: 42px;
     margin: -21px 0 0 -21px;
-    border: 1px solid rgba(22, 19, 15, 0.55);
+    border: 1px solid rgba(16, 24, 39, 0.55);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -344,7 +355,7 @@ html.js .reveal[data-delay="3"] { transition-delay: 0.26s; }
     border-color: var(--accent);
   }
   html.has-cursor .cursor-dot.is-hidden { opacity: 0; }
-  html.has-cursor.on-dark .cursor-ring { border-color: rgba(244, 241, 234, 0.6); }
+  html.has-cursor.on-dark .cursor-ring { border-color: rgba(243, 235, 221, 0.6); }
   html.has-cursor.on-dark .cursor-ring.is-label { background: var(--cream); border-color: var(--cream); }
   html.has-cursor.on-dark .cursor-ring.is-label .cursor-label { color: var(--ink); }
   html.has-cursor.on-dark .cursor-ring.is-link { background: rgba(224, 52, 11, 0.18); border-color: var(--accent); }
