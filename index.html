@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAYA — Writer · Designer · Developer · Researcher</title>
+  <meta name="description" content="MAYA is a creative working across writing, design, development and research — armed with a pen, a sword and a laptop.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23f4f1ea'/%3E%3Ctext x='50' y='72' font-size='64' font-family='Georgia' fill='%2316130f' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/index.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <style>
+<!-- @@INLINE_CSS@@ -->
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- custom cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"><span class="cursor-label"></span></div>
+
+  <!-- page transition veil -->
+  <div class="page-veil" aria-hidden="true"><span>ENTERING</span></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" role="banner">
+    <a class="nav-logo" href="#top" data-magnetic="0.25" aria-label="MAYA — back to top">
+      <span class="nav-logo-mark">M</span><span class="nav-logo-name">MAYA</span><span class="nav-logo-reg">®</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#work" class="nav-link"><span class="idx">01</span>WORK</a>
+      <a href="#about" class="nav-link"><span class="idx">02</span>ABOUT</a>
+      <a href="#experiments" class="nav-link"><span class="idx">03</span>EXPERIMENTS</a>
+      <a href="#contact" class="nav-link"><span class="idx">04</span>CONTACT</a>
+    </nav>
+    <button class="nav-menu" data-menu-open aria-expanded="false" aria-controls="menu-overlay" aria-label="Open menu">
+      <span class="nav-menu-lines"><i></i><i></i></span>
+      <span class="nav-menu-word">MENU</span>
+    </button>
+  </header>
+
+  <!-- ============ MENU OVERLAY ============ -->
+  <div class="menu-overlay" id="menu-overlay" aria-hidden="true">
+    <div class="menu-panel menu-panel-top"></div>
+    <div class="menu-panel menu-panel-bottom"></div>
+    <div class="menu-inner">
+      <p class="menu-kicker mono">NAVIGATION — EST. SOMEWHERE BETWEEN IMAGINATION &amp; TECHNOLOGY</p>
+      <nav class="menu-list" aria-label="Menu">
+        <a href="#work" class="menu-link"><span class="menu-num">01</span><span class="split">WORK</span><span class="menu-tag mono">SELECTED CHAOS</span></a>
+        <a href="#about" class="menu-link"><span class="menu-num">02</span><span class="split">ABOUT</span><span class="menu-tag mono">WHO IS MAYA?</span></a>
+        <a href="#experiments" class="menu-link"><span class="menu-num">03</span><span class="split">EXPERIMENTS</span><span class="menu-tag mono">THE SWORD</span></a>
+        <a href="#contact" class="menu-link"><span class="menu-num">04</span><span class="split">CONTACT</span><span class="menu-tag mono">MAKE NOISE</span></a>
+      </nav>
+      <div class="menu-foot mono">
+        <span>MAYA © 2026</span>
+        <span class="menu-close" data-menu-close role="button" tabindex="0">CLOSE [ESC]</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="scroll-wrap">
+    <main id="main">
+
+      <!-- ============ HERO ============ -->
+      <section class="hero" id="top" aria-label="Maya — writer, designer, developer, researcher">
+        <p class="hero-meta mono"><span>PORTFOLIO — 2026</span><span class="hero-meta-right">IMAGINATION × TECHNOLOGY</span></p>
+
+        <h1 class="hero-title" aria-label="MAYA">
+          <span class="hero-title-char" aria-hidden="true">M</span><span class="hero-title-char" aria-hidden="true">A</span><span class="hero-title-char" aria-hidden="true">Y</span><span class="hero-title-char" aria-hidden="true">A</span>
+        </h1>
+
+        <div class="hero-figure-wrap" data-mouse-depth="1">
+          <div class="hero-figure-scroll" data-scroll-fig>
+            <svg class="hero-svg" viewBox="0 0 1000 1000" role="img" aria-label="Illustration of Maya holding a pen in one hand and a sword in the other, a laptop floating beside her">
+              <ellipse class="fig-shadow" cx="500" cy="938" rx="250" ry="16" fill="#16130f" opacity="0.06"/>
+              <circle class="fig-halo" cx="500" cy="430" r="330" fill="none" stroke="#16130f" stroke-opacity="0.07" stroke-width="1.5"/>
+              <circle class="fig-halo" cx="500" cy="430" r="252" fill="none" stroke="#16130f" stroke-opacity="0.05" stroke-width="1"/>
+
+              <!-- identity words live in HTML; this is the figure -->
+
+              <!-- laptop (back layer, floating bottom-left) -->
+              <g class="obj laptop-group">
+                <path d="M 396 700 L 588 700 L 604 688 L 604 690 L 588 702 L 396 702 Z" fill="#16130f" fill-opacity="0.05"/>
+                <polygon points="416,656 564,656 584,696 436,696" fill="#16130f" fill-opacity="0.08" stroke="#16130f" stroke-width="3" stroke-linejoin="round"/>
+                <polygon points="426,664 554,664 570,690 442,690" fill="#f4f1ea" stroke="#16130f" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M 462 692 L 472 674 L 482 692 Z" fill="none" stroke="#e0340b" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M 468 682 L 540 682" stroke="#e0340b" stroke-width="2" opacity="0.7"/>
+                <circle cx="432" cy="676" r="2.5" fill="#16130f" opacity="0.5"/>
+                <rect x="400" y="696" width="192" height="14" rx="4" fill="#16130f" fill-opacity="0.04" stroke="#16130f" stroke-width="2.5"/>
+                <path d="M 470 703 L 498 703" stroke="#16130f" stroke-width="2" opacity="0.5"/>
+                <path class="laptop-spark" d="M 352 640 q -8 -18 6 -30 M 356 630 q -4 -12 8 -18" fill="none" stroke="#16130f" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+              </g>
+
+              <!-- pen arm + pen (left side) -->
+              <g class="obj pen-group">
+                <path class="arm-l" d="M 398 476 C 350 450 328 398 316 350" fill="none" stroke="#16130f" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="314" cy="344" r="10" fill="#f4f1ea" stroke="#16130f" stroke-width="3"/>
+                <path class="pen-body" d="M 318 352 L 268 276" stroke="#16130f" stroke-width="5" stroke-linecap="round"/>
+                <path class="pen-nib" d="M 268 276 L 262 262 L 274 268 Z" fill="#16130f"/>
+                <path class="ink-trail" d="M 258 246 q -10 -16 8 -24 M 264 240 q -6 -12 10 -18" fill="none" stroke="#16130f" stroke-width="1.6" stroke-linecap="round" opacity="0.6"/>
+                <circle cx="252" cy="230" r="3.2" fill="#e0340b"/>
+                <path class="ink-swoosh" d="M 236 260 q -26 8 -34 -14 q -6 -18 14 -20" fill="none" stroke="#16130f" stroke-width="1.6" stroke-linecap="round" opacity="0.5"/>
+              </g>
+
+              <!-- sword arm + sword (right side) -->
+              <g class="obj sword-group">
+                <path class="arm-r" d="M 602 476 C 650 450 672 398 684 350" fill="none" stroke="#16130f" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="686" cy="344" r="10" fill="#f4f1ea" stroke="#16130f" stroke-width="3"/>
+                <path class="sword-blade" d="M 686 352 L 718 118" stroke="#16130f" stroke-width="4.5" stroke-linecap="round"/>
+                <path class="sword-fuller" d="M 690 344 L 712 170" stroke="#16130f" stroke-width="1.4" stroke-linecap="round" opacity="0.4"/>
+                <path class="sword-guard" d="M 668 362 L 702 342" stroke="#16130f" stroke-width="6" stroke-linecap="round"/>
+                <circle class="sword-pommel" cx="662" cy="368" r="6" fill="#16130f"/>
+                <path class="ribbon" d="M 684 350 q 8 -18 20 -24 M 702 330 q -4 10 -10 14" fill="none" stroke="#e0340b" stroke-width="3.4" stroke-linecap="round"/>
+                <path class="sword-spark" d="M 744 96 q 8 -20 26 -24 M 748 104 q 4 -12 18 -16" fill="none" stroke="#16130f" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+              </g>
+
+              <!-- figure core -->
+              <g class="obj figure-core">
+                <path class="hair" d="M 410 318 C 420 236 580 236 590 318" fill="none" stroke="#16130f" stroke-width="4" stroke-linecap="round"/>
+                <path class="hair" d="M 432 262 C 466 228 534 228 568 262" fill="none" stroke="#16130f" stroke-width="3" stroke-linecap="round"/>
+                <path class="hair" d="M 468 246 C 486 238 514 238 532 246" fill="none" stroke="#16130f" stroke-width="2.4" stroke-linecap="round"/>
+                <circle class="head" cx="500" cy="330" r="92" fill="#f4f1ea" stroke="#16130f" stroke-width="3.5"/>
+                <path class="eye" d="M 458 324 q 9 7 18 0" fill="none" stroke="#16130f" stroke-width="2.6" stroke-linecap="round"/>
+                <path class="eye" d="M 524 324 q 9 7 18 0" fill="none" stroke="#16130f" stroke-width="2.6" stroke-linecap="round"/>
+                <path class="mouth" d="M 488 362 q 12 9 24 0" fill="none" stroke="#16130f" stroke-width="2.4" stroke-linecap="round"/>
+                <path class="neck" d="M 486 418 L 489 442 M 514 418 L 511 442" stroke="#16130f" stroke-width="3" stroke-linecap="round"/>
+                <path class="dress" d="M 392 468 C 428 522 452 662 458 792 L 542 792 C 548 662 572 522 608 468 C 565 498 528 504 500 504 C 472 504 435 498 392 468 Z" fill="#f4f1ea" stroke="#16130f" stroke-width="3.5" stroke-linejoin="round"/>
+                <path class="hem" d="M 452 780 q 48 10 96 0" fill="none" stroke="#16130f" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+                <path class="scarf" d="M 396 484 C 448 518 552 518 604 484" fill="none" stroke="#e0340b" stroke-width="4.5" stroke-linecap="round"/>
+                <path class="scarf-tail" d="M 604 484 C 642 498 660 530 654 562" fill="none" stroke="#e0340b" stroke-width="4" stroke-linecap="round"/>
+              </g>
+
+              <!-- sparks -->
+              <g class="obj sparks">
+                <path class="spark" d="M 200 140 l 3 11 l 11 3 l -11 3 l -3 11 l -3 -11 l -11 -3 l 11 -3 Z" fill="none" stroke="#e0340b" stroke-width="2"/>
+                <path class="spark" d="M 822 108 l 2.6 9 l 9 2.6 l -9 2.6 l -2.6 9 l -2.6 -9 l -9 -2.6 l 9 -2.6 Z" fill="none" stroke="#16130f" stroke-width="1.8"/>
+                <path class="spark" d="M 244 622 l 2.2 7.6 l 7.6 2.2 l -7.6 2.2 l -2.2 7.6 l -2.2 -7.6 l -7.6 -2.2 l 7.6 -2.2 Z" fill="none" stroke="#16130f" stroke-width="1.6"/>
+                <path class="spark" d="M 796 664 l 2.2 7.6 l 7.6 2.2 l -7.6 2.2 l -2.2 7.6 l -2.2 -7.6 l -7.6 -2.2 l 7.6 -2.2 Z" fill="none" stroke="#16130f" stroke-width="1.6"/>
+              </g>
+            </svg>
+            <!-- interactive hotspots (inside figure wrapper so they track the illustration) -->
+            <div class="hotspots" aria-hidden="true">
+              <div class="hotspot hs-pen" data-cursor="WRITE">
+                <span class="hs-label mono">WRITE WORLDS.</span>
+              </div>
+              <div class="hotspot hs-sword" data-cursor="EXPLORE">
+                <span class="hs-label mono">FIGHT FOR IDEAS.</span>
+              </div>
+              <div class="hotspot hs-laptop" data-cursor="BUILD">
+                <span class="hs-label mono">BUILD THE IMPOSSIBLE.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- identity words -->
+        <div class="identity-words" aria-hidden="true">
+          <span class="iword iw-1" data-depth="1.6" data-rot="-5">WRITER</span>
+          <span class="iword iw-2" data-depth="2.4" data-rot="4">DESIGNER</span>
+          <span class="iword iw-3" data-depth="1.2" data-rot="2">DEVELOPER</span>
+          <span class="iword iw-4" data-depth="2.0" data-rot="-3">RESEARCHER</span>
+          <span class="iword iw-5" data-depth="1.4" data-rot="0">DREAMER</span>
+          <span class="iword iw-6" data-depth="2.8" data-rot="3">BUILDER</span>
+        </div>
+
+        <!-- intro copy -->
+        <div class="hero-intro">
+          <p class="hero-line">I write stories.</p>
+          <p class="hero-line">I design experiences.</p>
+          <p class="hero-line">I build things.</p>
+          <p class="hero-after">— sometimes all at once.</p>
+        </div>
+
+        <div class="hero-scroll-hint mono" aria-hidden="true">
+          <span>SCROLL TO ENTER</span>
+          <i class="hint-line"></i>
+        </div>
+      </section>
+
+      <!-- ============ WORLDS INTRO ============ -->
+      <section class="worlds-intro" aria-label="Three worlds">
+        <p class="worlds-kicker label">THE MAP</p>
+        <h2 class="worlds-statement split">
+          MAYA MOVES BETWEEN
+          <em class="worlds-word" data-world="pen">three worlds</em> —
+          <em class="worlds-word worlds-word-pen" data-world="pen">the pen</em>,
+          <em class="worlds-word worlds-word-sword" data-world="sword">the sword</em>,
+          <em class="worlds-word worlds-word-laptop" data-world="laptop">the laptop</em>.
+        </h2>
+        <p class="worlds-note mono">EACH OBJECT LEADS SOMEWHERE. FOLLOW ONE. FOLLOW ALL. THEY OVERLAP ANYWAY.</p>
+        <div class="worlds-arrows mono" aria-hidden="true">
+          <span>↓</span><span>↓</span><span>↓</span>
+        </div>
+      </section>
+
+      <!-- ============ THE PEN — STORIES ============ -->
+      <section class="pen-section" id="stories" aria-label="The pen — stories">
+        <div class="pen-bg-label" aria-hidden="true">STORIES</div>
+
+        <div class="section-head pen-head">
+          <div>
+            <p class="label">WORLD I — WRITING</p>
+            <h2 class="section-title split">THE PEN</h2>
+          </div>
+          <p class="section-sub reveal" data-delay="1">Every world begins somewhere.<br><span class="italic">Mine usually begins with a bad idea at 2 AM.</span></p>
+        </div>
+
+        <div class="manuscript" data-cursor-dark>
+          <div class="manuscript-gutter mono" aria-hidden="true">
+            <span>CH. 07</span>
+            <span>P. 112</span>
+            <span>DRAFT 9</span>
+            <span class="gutter-note italic">please stop rewriting this chapter</span>
+          </div>
+          <div class="manuscript-body">
+            <p class="ms-kicker mono">FROM — “A CITY THAT REMEMBERS” · AN UNFINISHED NOVEL</p>
+            <p class="ms-text split reveal">
+              The city had a way of forgetting people. The streets remembered, though —
+              they kept every footstep, every dropped key, every half-apology
+              <span class="ms-crossed">whispered into the dark and immediately regretted</span>
+              left on the pavement like small coins.
+            </p>
+            <p class="ms-text split reveal" data-delay="1">
+              Lena collected them. That was the job nobody advertised:
+              <span class="ms-ink">deliver the forgotten things back to the people who dropped them.</span>
+              The catch — and there was always a catch — she couldn't keep anything for herself.
+            </p>
+            <p class="ms-margin-note italic" aria-hidden="true">delete this paragraph.<br>then keep it.</p>
+            <p class="ms-margin-note-2 italic" aria-hidden="true">the catch is the whole book</p>
+          </div>
+          <div class="manuscript-doodle" aria-hidden="true">
+            <svg viewBox="0 0 200 200">
+              <path d="M 20 170 C 60 60 140 40 180 20" fill="none" stroke="#16130f" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+              <path d="M 40 176 C 70 90 120 70 150 60" fill="none" stroke="#e0340b" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+              <circle cx="172" cy="34" r="10" fill="none" stroke="#16130f" stroke-width="2" opacity="0.4"/>
+              <path d="M 166 30 q 6 -8 12 -4" fill="none" stroke="#16130f" stroke-width="1.6" opacity="0.4"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="writing-list" data-cursor-dark>
+          <div class="writing-row reveal" data-cursor="READ">
+            <span class="writing-num mono">W.01</span>
+            <div class="writing-main">
+              <h3 class="writing-title">A CITY THAT REMEMBERS</h3>
+              <p class="writing-desc mono">URBAN FANTASY · NOVEL IN PROGRESS · 47,000 WORDS · MESSY · ALIVE</p>
+            </div>
+            <span class="writing-status italic">a courier who delivers forgotten memories — and can't keep any of them</span>
+          </div>
+          <div class="writing-row reveal" data-cursor="READ">
+            <span class="writing-num mono">W.02</span>
+            <div class="writing-main">
+              <h3 class="writing-title">THE LAST DRAFT OF SUMMER</h3>
+              <p class="writing-desc mono">SHORT FICTION · EXPERIMENTAL · SECOND PERSON · 12 PAGES</p>
+            </div>
+            <span class="writing-status italic">written entirely in instructions — “open the window. now close it again.”</span>
+          </div>
+          <div class="writing-row reveal" data-cursor="READ">
+            <span class="writing-num mono">W.03</span>
+            <div class="writing-main">
+              <h3 class="writing-title">UNDERGROUND WEATHER</h3>
+              <p class="writing-desc mono">STORY CONCEPT · WORLD-BUILDING · PENDING</p>
+            </div>
+            <span class="writing-status italic">a basement that predicts the future by the way the rain sounds on the pipes</span>
+          </div>
+        </div>
+
+        <div class="pen-foot mono reveal">
+          <span>THE PEN CREATES WORLDS.</span>
+          <span class="pen-foot-rule"></span>
+          <span>NEXT: THE SWORD ↓</span>
+        </div>
+      </section>
+
+      <!-- ============ THE SWORD — CHAOS ============ -->
+      <section class="sword-section" id="experiments" aria-label="The sword — chaos">
+        <div class="sword-bg-label" aria-hidden="true">CHAOS</div>
+
+        <div class="sword-head">
+          <p class="label">WORLD II — EXPERIMENTS</p>
+          <h2 class="section-title split">THE SWORD</h2>
+          <p class="section-sub reveal" data-delay="1">Some ideas deserve to be fought for.<br><span class="italic">Others just refuse to leave me alone.</span></p>
+        </div>
+
+        <div class="sword-marquee marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <span>FIGHT FOR IDEAS — HACKATHONS — GAME JAMS — WEIRD CONCEPTS — PROVE THEM WRONG —</span>
+            <span>FIGHT FOR IDEAS — HACKATHONS — GAME JAMS — WEIRD CONCEPTS — PROVE THEM WRONG —</span>
+          </div>
+        </div>
+
+        <div class="sword-scroll-wrap">
+          <div class="sword-track">
+            <div class="sword-track-intro">
+              <p class="mono">ARTIFACTS FROM THE FRONT LINES — SCROLL →</p>
+              <p class="sword-track-title">battles fought,<br>mostly with <span class="accent">laptops</span>,<br>sometimes with <span class="accent">caffeine</span>.</p>
+            </div>
+
+            <article class="artifact" data-cursor="VIEW" data-transition="artifacts.html">
+              <span class="artifact-num mono">A.01 — HACKATHON</span>
+              <div class="artifact-art artifact-art-1" aria-hidden="true">
+                <svg viewBox="0 0 220 220">
+                  <rect x="30" y="40" width="160" height="120" fill="none" stroke="#f4f1ea" stroke-width="2"/>
+                  <path d="M 30 40 l 160 120 M 190 40 l -160 120" stroke="#e0340b" stroke-width="1.6"/>
+                  <circle cx="110" cy="100" r="30" fill="none" stroke="#f4f1ea" stroke-width="2"/>
+                  <path d="M 70 180 l 10 -24 l 10 24 M 130 180 l 10 -24 l 10 24" stroke="#f4f1ea" stroke-width="2"/>
+                </svg>
+              </div>
+              <h3 class="artifact-title">48 HOURS TO FIX A PROBLEM WE DIDN'T HAVE</h3>
+              <p class="artifact-meta mono">TEAM OF 4 · ALL-NIGHTER · 1 WINNING PITCH</p>
+              <p class="artifact-desc">Built a wayfinding system for a campus that refused to be navigated. Sleep was optional. Top-3 finish.</p>
+            </article>
+
+            <article class="artifact" data-cursor="VIEW" data-transition="artifacts.html">
+              <span class="artifact-num mono">A.02 — GAME JAM</span>
+              <div class="artifact-art artifact-art-2" aria-hidden="true">
+                <svg viewBox="0 0 220 220">
+                  <path d="M 110 190 L 110 70" stroke="#f4f1ea" stroke-width="3"/>
+                  <path d="M 110 70 C 130 50 150 52 168 68" stroke="#f4f1ea" stroke-width="3" fill="none"/>
+                  <path d="M 90 96 L 130 82" stroke="#e0340b" stroke-width="5"/>
+                  <circle cx="110" cy="200" r="12" fill="none" stroke="#f4f1ea" stroke-width="2"/>
+                </svg>
+              </div>
+              <h3 class="artifact-title">A SWORD THAT REFUSES TO BE DRAWN</h3>
+              <p class="artifact-meta mono">72H · 2 PERSON TEAM · JAM FAVOURITE</p>
+              <p class="artifact-desc">A puzzle game about a legendary blade with separation anxiety. The sword is the protagonist. It does not want to fight.</p>
+            </article>
+
+            <article class="artifact" data-cursor="VIEW" data-transition="artifacts.html">
+              <span class="artifact-num mono">A.03 — CREATIVE EXPERIMENT</span>
+              <div class="artifact-art artifact-art-3" aria-hidden="true">
+                <svg viewBox="0 0 220 220">
+                  <path d="M 40 170 C 60 120 100 110 110 90 C 118 72 108 56 90 58 C 70 60 58 84 66 102" fill="none" stroke="#f4f1ea" stroke-width="2.4"/>
+                  <path d="M 66 102 C 74 118 96 122 110 138 C 126 154 132 176 116 184" fill="none" stroke="#e0340b" stroke-width="2.4"/>
+                  <text x="150" y="60" font-family="Georgia" font-style="italic" font-size="26" fill="#f4f1ea">“no.”</text>
+                </svg>
+              </div>
+              <h3 class="artifact-title">A WEBSITE THAT ARGUES WITH YOU</h3>
+              <p class="artifact-meta mono">CONCEPT · INTERACTIVE · 1 WEEK</p>
+              <p class="artifact-desc">Every scroll is a rebuttal. It lost every argument and still asked for a second date. Very proud of it.</p>
+            </article>
+
+            <article class="artifact" data-cursor="VIEW" data-transition="artifacts.html">
+              <span class="artifact-num mono">A.04 — SIDE QUEST</span>
+              <div class="artifact-art artifact-art-4" aria-hidden="true">
+                <svg viewBox="0 0 220 220">
+                  <circle cx="110" cy="110" r="54" fill="none" stroke="#f4f1ea" stroke-width="2"/>
+                  <circle cx="110" cy="110" r="6" fill="#e0340b"/>
+                  <path d="M 56 110 A 54 54 0 0 1 164 110" fill="none" stroke="#f4f1ea" stroke-width="2" stroke-dasharray="4 8"/>
+                  <path d="M 74 74 l 8 20 l 20 8 l -20 8 l -8 20 l -8 -20 l -20 -8 l 20 -8 Z" fill="none" stroke="#f4f1ea" stroke-width="1.6"/>
+                  <path d="M 146 146 l 6 14 l 14 6 l -14 6 l -6 14 l -6 -14 l -14 -6 l 14 -6 Z" fill="none" stroke="#e0340b" stroke-width="1.6"/>
+                </svg>
+              </div>
+              <h3 class="artifact-title">AN APP FOR COLLECTING COINCIDENCES</h3>
+              <p class="artifact-meta mono">CONCEPT · NOT YET BUILT · HAUNTING ME</p>
+              <p class="artifact-desc">Log every strange coincidence. Let the app find the pattern you're definitely not imagining. I keep coming back to this one.</p>
+            </article>
+
+            <div class="sword-track-outro">
+              <p class="sword-outro-title">THE SWORD FIGHTS<br>FOR IDEAS.</p>
+              <p class="mono">NEXT: THE LAPTOP ↓</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ THE LAPTOP — BUILD ============ -->
+      <section class="laptop-section" id="build" aria-label="The laptop — build">
+        <div class="laptop-bg-label" aria-hidden="true">BUILD</div>
+
+        <div class="section-head laptop-head">
+          <div>
+            <p class="label">WORLD III — MAKING</p>
+            <h2 class="section-title split">THE LAPTOP</h2>
+          </div>
+          <p class="section-sub reveal" data-delay="1">If I don't know how to build it yet,<br><span class="italic">that's a temporary problem.</span></p>
+        </div>
+
+        <div class="terminal reveal" data-cursor-dark>
+          <div class="terminal-bar mono">
+            <span class="terminal-dots"><i></i><i></i><i></i></span>
+            <span>maya@imagination: ~/worlds/build</span>
+          </div>
+          <div class="terminal-body mono">
+            <p><span class="t-prompt">$</span> whoami</p>
+            <p class="t-out">maya — writer / designer / developer / researcher<span class="t-blink">▌</span></p>
+            <p><span class="t-prompt">$</span> ls ./projects</p>
+            <p class="t-out">reminisce/&nbsp;&nbsp;hackathon/&nbsp;&nbsp;research/&nbsp;&nbsp;game-jam/&nbsp;&nbsp;experiment/</p>
+            <p><span class="t-prompt">$</span> ./build --everything --now</p>
+            <p class="t-out t-accent">→ compiling 5 worlds… <span class="t-blink">▌</span></p>
+          </div>
+        </div>
+
+        <div class="toolkit">
+          <p class="toolkit-kicker label">ARSENAL — TOOLS &amp; SKILLS</p>
+          <div class="toolkit-words" aria-hidden="true">
+            <span class="tk tk-1">DESIGN</span>
+            <span class="tk tk-2">FIGMA</span>
+            <span class="tk tk-3">PHOTOSHOP</span>
+            <span class="tk tk-4">WEB DEV</span>
+            <span class="tk tk-5">JAVA</span>
+            <span class="tk tk-6">C++</span>
+            <span class="tk tk-7">AI</span>
+            <span class="tk tk-8">RESEARCH</span>
+            <span class="tk tk-9">WRITING</span>
+            <span class="tk tk-10">UI/UX</span>
+            <span class="tk tk-11">CREATIVE DIRECTION</span>
+            <span class="tk tk-12">PYTHON</span>
+            <span class="tk tk-13">REACT</span>
+            <span class="tk tk-14">TENSORFLOW</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SELECTED CHAOS (WORK) ============ -->
+      <section class="work-section" id="work" aria-label="Selected work">
+        <div class="section-head work-head">
+          <div>
+            <p class="label">SELECTED CHAOS</p>
+            <h2 class="section-title split">THE WORK<span class="title-dot">.</span></h2>
+          </div>
+          <p class="section-sub reveal" data-delay="1">Five projects, five moods,<br><span class="italic">one very tired person.</span></p>
+        </div>
+
+        <div class="work-list">
+          <a class="work-row" href="project.html?p=reminisce" data-transition="project" data-cursor="VIEW">
+            <span class="work-row-line"></span>
+            <span class="work-num mono">01</span>
+            <div class="work-main">
+              <h3 class="work-title">REMINISCE</h3>
+              <p class="work-meta mono">MEMORY ORGANIZATION · UX · AI</p>
+            </div>
+            <span class="work-year mono">2025</span>
+            <div class="work-preview work-preview-1" aria-hidden="true">
+              <svg viewBox="0 0 300 200">
+                <rect width="300" height="200" fill="#f4f1ea"/>
+                <rect x="0" y="0" width="300" height="14" fill="#16130f"/>
+                <circle cx="18" cy="7" r="3" fill="#e0340b"/>
+                <circle cx="30" cy="7" r="3" fill="#f4f1ea" opacity="0.5"/>
+                <circle cx="42" cy="7" r="3" fill="#f4f1ea" opacity="0.5"/>
+                <text x="20" y="52" font-family="Georgia" font-size="22" fill="#16130f" font-style="italic">the memory</text>
+                <text x="20" y="76" font-family="Georgia" font-size="22" fill="#16130f" font-style="italic">lives in the detail</text>
+                <rect x="20" y="96" width="120" height="70" fill="#ece8de" stroke="#16130f" stroke-width="1.5"/>
+                <rect x="160" y="96" width="120" height="70" fill="#ece8de" stroke="#16130f" stroke-width="1.5"/>
+                <circle cx="80" cy="131" r="18" fill="none" stroke="#16130f" stroke-width="2"/>
+                <path d="M 200 131 l 10 10 l 22 -26" fill="none" stroke="#e0340b" stroke-width="3"/>
+                <rect x="20" y="180" width="260" height="8" fill="#16130f" opacity="0.12"/>
+              </svg>
+            </div>
+            <span class="work-hint mono">OPEN →</span>
+          </a>
+
+          <a class="work-row" href="project.html?p=hackathon" data-transition="project" data-cursor="VIEW">
+            <span class="work-row-line"></span>
+            <span class="work-num mono">02</span>
+            <div class="work-main">
+              <h3 class="work-title">HACKATHON PROJECT</h3>
+              <p class="work-meta mono">PRODUCT DESIGN · DEVELOPMENT · PROBLEM SOLVING</p>
+            </div>
+            <span class="work-year mono">2024</span>
+            <div class="work-preview work-preview-2" aria-hidden="true">
+              <svg viewBox="0 0 300 200">
+                <rect width="300" height="200" fill="#f4f1ea"/>
+                <path d="M 0 140 L 80 80 L 150 120 L 220 50 L 300 100 L 300 200 L 0 200 Z" fill="#16130f"/>
+                <path d="M 0 140 L 80 80 L 150 120 L 220 50 L 300 100" fill="none" stroke="#e0340b" stroke-width="3"/>
+                <circle cx="220" cy="50" r="7" fill="#e0340b"/>
+                <text x="24" y="44" font-family="monospace" font-size="16" fill="#16130f">48h · climb</text>
+              </svg>
+            </div>
+            <span class="work-hint mono">OPEN →</span>
+          </a>
+
+          <a class="work-row" href="project.html?p=research" data-transition="project" data-cursor="VIEW">
+            <span class="work-row-line"></span>
+            <span class="work-num mono">03</span>
+            <div class="work-main">
+              <h3 class="work-title">RESEARCH PROJECT</h3>
+              <p class="work-meta mono">ARTIFICIAL INTELLIGENCE · CNN · COMPUTER VISION</p>
+            </div>
+            <span class="work-year mono">2024</span>
+            <div class="work-preview work-preview-3" aria-hidden="true">
+              <svg viewBox="0 0 300 200">
+                <rect width="300" height="200" fill="#f4f1ea"/>
+                <path d="M 20 20 h 60 v 60 h -60 Z M 90 20 h 60 v 60 h -60 Z M 160 20 h 60 v 60 h -60 Z M 230 20 h 50 v 60 h -50 Z" fill="none" stroke="#16130f" stroke-width="1.5"/>
+                <path d="M 20 90 h 60 v 60 h -60 Z M 90 90 h 60 v 60 h -60 Z M 160 90 h 60 v 60 h -60 Z M 230 90 h 50 v 60 h -50 Z" fill="none" stroke="#16130f" stroke-width="1.5"/>
+                <rect x="55" y="55" width="60" height="60" fill="#16130f" opacity="0.85"/>
+                <path d="M 110 120 l 26 -30 l 22 14 l 36 -52" fill="none" stroke="#e0340b" stroke-width="3"/>
+                <circle cx="194" cy="52" r="5" fill="#e0340b"/>
+                <text x="20" y="180" font-family="monospace" font-size="13" fill="#16130f">acc 0.91 — loss ↓</text>
+              </svg>
+            </div>
+            <span class="work-hint mono">OPEN →</span>
+          </a>
+
+          <a class="work-row" href="project.html?p=gamejam" data-transition="project" data-cursor="VIEW">
+            <span class="work-row-line"></span>
+            <span class="work-num mono">04</span>
+            <div class="work-main">
+              <h3 class="work-title">GAME JAM PROJECT</h3>
+              <p class="work-meta mono">GAME DESIGN · DEVELOPMENT · 72 HOURS</p>
+            </div>
+            <span class="work-year mono">2023</span>
+            <div class="work-preview work-preview-4" aria-hidden="true">
+              <svg viewBox="0 0 300 200">
+                <rect width="300" height="200" fill="#f4f1ea"/>
+                <path d="M 150 190 L 150 60" stroke="#16130f" stroke-width="4"/>
+                <path d="M 150 60 C 176 36 204 38 226 58" fill="none" stroke="#16130f" stroke-width="4"/>
+                <path d="M 124 92 L 178 74" stroke="#e0340b" stroke-width="7"/>
+                <circle cx="150" cy="196" r="8" fill="none" stroke="#16130f" stroke-width="2.5"/>
+                <text x="40" y="40" font-family="Georgia" font-style="italic" font-size="20" fill="#16130f">“please don't.”</text>
+                <path d="M 40 44 q 60 4 100 -8" stroke="#e0340b" stroke-width="1.6" fill="none"/>
+              </svg>
+            </div>
+            <span class="work-hint mono">OPEN →</span>
+          </a>
+
+          <a class="work-row" href="project.html?p=experiment" data-transition="project" data-cursor="VIEW">
+            <span class="work-row-line"></span>
+            <span class="work-num mono">05</span>
+            <div class="work-main">
+              <h3 class="work-title">CREATIVE EXPERIMENT</h3>
+              <p class="work-meta mono">CODE · INTERACTION · PROVOKING PEOPLE</p>
+            </div>
+            <span class="work-year mono">2023</span>
+            <div class="work-preview work-preview-5" aria-hidden="true">
+              <svg viewBox="0 0 300 200">
+                <rect width="300" height="200" fill="#f4f1ea"/>
+                <path d="M 30 150 C 60 90 110 80 130 60 C 142 48 136 34 120 34 C 100 34 84 56 94 78" fill="none" stroke="#16130f" stroke-width="2.6"/>
+                <path d="M 94 78 C 104 96 130 100 148 118 C 168 138 172 162 152 170" fill="none" stroke="#e0340b" stroke-width="2.6"/>
+                <circle cx="150" cy="90" r="26" fill="none" stroke="#16130f" stroke-width="1.6" stroke-dasharray="3 5"/>
+                <text x="200" y="60" font-family="Georgia" font-style="italic" font-size="22" fill="#16130f">no.</text>
+              </svg>
+            </div>
+            <span class="work-hint mono">OPEN →</span>
+          </a>
+        </div>
+
+        <div class="work-foot mono">
+          <span>05 PROJECTS — 0 REGRETS (EST.)</span>
+          <span>HOVER TO PREVIEW · CLICK TO ENTER</span>
+        </div>
+      </section>
+
+      <!-- ============ WHO IS MAYA? ============ -->
+      <section class="about-section" id="about" aria-label="Who is Maya?">
+        <div class="about-phrases" aria-hidden="true">
+          <span class="phrase ph-1">too technical for just writing.</span>
+          <span class="phrase ph-2">too imaginative for just coding.</span>
+          <span class="phrase ph-3">too curious to stay in one lane.</span>
+          <span class="phrase ph-4">probably doing five things right now.</span>
+          <span class="phrase ph-5">the pen, the sword, the laptop — all of them.</span>
+        </div>
+
+        <div class="about-pin">
+          <p class="about-kicker label">WHO IS MAYA?</p>
+          <h2 class="about-statement split">
+            I never really learned<br>
+            <span class="about-statement-2">how to pick <em class="accent">one</em> thing.</span>
+          </h2>
+          <p class="about-body reveal" data-delay="2">
+            So I picked all of them. Writing pays the imagination, design pays the eye,
+            code pays the rent — and research is what happens when the three won't stop arguing.
+            I exist between worlds on purpose. The seams are where the good stuff is.
+          </p>
+          <div class="about-disciplines mono reveal" data-delay="3">
+            <span>GRAPHIC DESIGN</span><span>WEB DESIGN</span><span>DEVELOPMENT</span><span>RESEARCH</span><span>CREATIVE WRITING</span><span>INTERACTIVE EXPERIENCES</span><span>AI &amp; EMERGING TECH</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CURRENTLY OBSESSED ============ -->
+      <section class="obsessed-section" id="obsessed" aria-label="Currently obsessed with">
+        <p class="label">CURRENTLY OBSESSED WITH</p>
+        <div class="obsessed-list">
+          <div class="obs-row reveal" data-cursor="OBSESSED">
+            <span class="obs-glyph" aria-hidden="true">✎</span>
+            <h3 class="obs-text split">Writing a novel no one asked for</h3>
+            <span class="obs-note mono italic">chapter 11 is fighting back</span>
+          </div>
+          <div class="obs-row reveal" data-cursor="OBSESSED">
+            <span class="obs-glyph" aria-hidden="true">✦</span>
+            <h3 class="obs-text split">Building weird things with AI</h3>
+            <span class="obs-note mono italic">the weirder the better</span>
+          </div>
+          <div class="obs-row reveal" data-cursor="OBSESSED">
+            <span class="obs-glyph" aria-hidden="true">⌘</span>
+            <h3 class="obs-text split">Interactive web experiences</h3>
+            <span class="obs-note mono italic">you're standing in one</span>
+          </div>
+          <div class="obs-row reveal" data-cursor="OBSESSED">
+            <span class="obs-glyph" aria-hidden="true">⚔</span>
+            <h3 class="obs-text split">Urban fantasy</h3>
+            <span class="obs-note mono italic">magic under the overpass</span>
+          </div>
+          <div class="obs-row reveal" data-cursor="OBSESSED">
+            <span class="obs-glyph" aria-hidden="true">▣</span>
+            <h3 class="obs-text split">Game jams</h3>
+            <span class="obs-note mono italic">72h of beautiful decisions</span>
+          </div>
+          <div class="obs-row reveal" data-cursor="OBSESSED">
+            <span class="obs-glyph" aria-hidden="true">◉</span>
+            <h3 class="obs-text split">Research experiments</h3>
+            <span class="obs-note mono italic">mostly on myself</span>
+          </div>
+          <div class="obs-row reveal" data-cursor="OBSESSED">
+            <span class="obs-glyph" aria-hidden="true">▲</span>
+            <h3 class="obs-text split">Making unnecessarily ambitious projects</h3>
+            <span class="obs-note mono italic">like this website</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FOOTER ============ -->
+      <footer class="footer" id="contact" aria-label="Contact">
+        <div class="footer-inner">
+          <p class="footer-kicker label">CONTACT — SAY HELLO</p>
+          <h2 class="footer-title split">
+            WHAT'S <em class="accent">NEXT?</em>
+          </h2>
+          <p class="footer-sub italic">Probably something unnecessarily ambitious.</p>
+
+          <div class="footer-links">
+            <a class="footer-link" href="mailto:hello@maya-works.dev" data-magnetic="0.3" data-cursor="WRITE">
+              <span class="mono">01</span>EMAIL<span class="footer-arr">↗</span>
+            </a>
+            <a class="footer-link" href="https://github.com/" target="_blank" rel="noopener" data-magnetic="0.3" data-cursor="BUILD">
+              <span class="mono">02</span>GITHUB<span class="footer-arr">↗</span>
+            </a>
+            <a class="footer-link" href="https://linkedin.com/" target="_blank" rel="noopener" data-magnetic="0.3" data-cursor="EXPLORE">
+              <span class="mono">03</span>LINKEDIN<span class="footer-arr">↗</span>
+            </a>
+            <a class="footer-link" href="https://instagram.com/" target="_blank" rel="noopener" data-magnetic="0.3" data-cursor="DREAM">
+              <span class="mono">04</span>INSTAGRAM<span class="footer-arr">↗</span>
+            </a>
+          </div>
+
+          <p class="footer-final mono">
+            MAYA WAS BUILT WITH A PEN, A SWORD, A LAPTOP,
+            AND QUESTIONABLE AMOUNTS OF SLEEP.
+          </p>
+        </div>
+        <div class="footer-watermark" aria-hidden="true">MAYA</div>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="js/scroller.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/index.js"></script>
+  <script>
+<!-- @@INLINE_JS@@ -->
+  </script>
+</body>
+</html>
